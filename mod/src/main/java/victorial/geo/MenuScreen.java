@@ -15,7 +15,7 @@ public class MenuScreen extends Screen {
     private int px, py, pw, ph;
 
     public MenuScreen() {
-        super(Component.literal("Geopolítico"));
+        super(Component.literal("Victorial Utils"));
     }
 
     @Override
@@ -89,7 +89,7 @@ public class MenuScreen extends Screen {
         remache(g, px + 4, py + 4);
         remache(g, px + pw - 8, py + 4);
         remache(g, px + 4, py + ph - 8);
-        g.drawCenteredString(font, "✠ GEOPOLÍTICO ✠", px + pw / 2, py + 8, 0xFFC2B280);
+        g.drawCenteredString(font, "✠ VICTORIAL UTILS ✠", px + pw / 2, py + 8, 0xFFC2B280);
 
         if (!ajustes) {
             int w = (pw - 36) / 3;

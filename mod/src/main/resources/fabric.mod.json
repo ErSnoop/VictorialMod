@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "geopolitico",
   "version": "1.0.0",
-  "name": "Geopolítico",
+  "name": "Victorial Utils",
   "description": "Hitboxes por bando y pings para geopolíticos",
   "environment": "client",
   "entrypoints": { "client": ["victorial.geo.GeoClient"] },
