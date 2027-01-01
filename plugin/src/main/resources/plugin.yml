@@ -1,0 +1,5 @@
+name: GeoPings
+version: 1.0.0
+main: victorial.geoplugin.GeoPings
+api-version: '1.21.11'
+description: Reenvia los pings del mod Geopolitico
